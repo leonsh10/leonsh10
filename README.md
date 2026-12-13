@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I’m Leon Shala
 
-<!--
-**leonsh10/leonsh10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a software engineer in Pristina, Kosovo. I work on applied AI and full-stack products. I’ve also led a team of four and helped take a shopping app from its first commit to both app stores.
 
-Here are some ideas to get you started:
+Lately I’ve been thinking about a deceptively small question. **If an agent issues a refund and then loses its connection, what should it retry?**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I built [Agent Reliability Lab](https://github.com/leonsh10/agent-reliability-lab) to make that question easier to explore. You can [take a provider offline](https://leonshala.dev/#ai/playground/outage), replay a tool call or compare two retry policies on the same 100 simulated requests.
+
+Most of my day-to-day work is in private repositories. Here are three decisions I can share.
+
+- [Where I draw the line between retrying a reply and repeating an action](https://leonshala.dev/work/ai-agent/)
+- [Why our team kept a single backend](https://leonshala.dev/work/dp-platform/)
+- [Why we built our own React Native components](https://leonshala.dev/work/gjirafamall/)
+
+[Portfolio](https://leonshala.dev/) · [Engineering notes](https://leonshala.dev/#blog) · [LinkedIn](https://www.linkedin.com/in/leonshala/)
