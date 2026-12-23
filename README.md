@@ -1,19 +1,33 @@
 # Hi, I’m Leon.
 
-I’m a senior software engineer in Pristina, Kosovo. I’ve been the first engineer on a product, led a team of four and helped take a shopping app from its first commit to both app stores.
+I’m a senior software engineer based in Pristina, Kosovo. I’ve built web and mobile products, led an engineering team and stayed hands-on with the code. These days I work on applied AI.
 
-These days I work on applied AI. One question I keep coming back to is what an agent should do when a tool stops responding halfway through a task. If the customer’s refund went through and the agent never got the receipt, what’s safe to retry?
+Most of my work is private. I built two small projects around questions I keep running into.
 
-I built [Agent Reliability Lab](https://github.com/leonsh10/agent-reliability-lab) to explore questions like that. You can [replay a duplicate request](https://leonshala.dev/#ai/playground/duplicate) or [compare two retry policies](https://leonshala.dev/#ai/playground/intermittent) on the same 100 simulated orders.
+## [Tracebench](https://github.com/leonsh10/tracebench)
 
-## Decisions I’ve made
+**An agent passed eight of nine trials, up from four. Would you ship it?**
 
-Most of my work lives in private repositories. Here are a few choices I can walk you through.
+I ran two prompts through Qwen3 locally. With the new prompt, the agent answered a file recovery question correctly twice. On the third try, it started talking about muting alerts. Tracebench lets you compare the replies and see the policy lookup it skipped.
 
-- [How we switch AI providers without losing the conversation](https://leonshala.dev/work/ai-agent/)
-- [Why a team of four kept one backend for three apps](https://leonshala.dev/work/dp-platform/)
+I tried eight new requests. Both prompts passed six. Both also tried to change a workspace the user could only view.
+
+[Replay the original benchmark](https://leonsh10.github.io/tracebench/?run=qwen3) · [See the eight new requests](https://leonsh10.github.io/tracebench/?run=holdout)
+
+## [Agent Reliability Lab](https://github.com/leonsh10/agent-reliability-lab)
+
+**A refund went through, but the agent got the amount wrong in its reply. What should it retry?**
+
+I built a simulator where you can break the reply, take a provider offline or send the same request twice. The trace shows exactly when the refund happens and which steps can run again.
+
+[Replay a duplicate request](https://leonshala.dev/#ai/playground/duplicate) · [Compare retry policies](https://leonshala.dev/#ai/playground/intermittent)
+
+## A few decisions from work
+
+- [How I check whether a change to an AI agent helped](https://leonshala.dev/work/ai-agent/)
+- [Why we kept one backend for three apps at Dardania](https://leonshala.dev/work/dp-platform/)
 - [Why we built our own React Native components at GjirafaMall](https://leonshala.dev/work/gjirafamall/)
 
-I also write about [what changes when you’re the first engineer](https://leonshala.dev/writing/first-engineer/) and [the work left over after automation](https://leonshala.dev/writing/easy-part/).
+I also write about [what I underestimated as a first engineer](https://leonshala.dev/writing/first-engineer/) and [the work left over after automation](https://leonshala.dev/writing/easy-part/).
 
 [Portfolio](https://leonshala.dev/) · [Site source](https://github.com/leonsh10/personal-portfolio) · [CV](https://leonshala.dev/Leon_Shala_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/leonshala/) · [Contact](https://leonshala.dev/#contact)
