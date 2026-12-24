@@ -2,7 +2,7 @@
 
 I’m a senior software engineer based in Pristina, Kosovo. I’ve built web and mobile products, led an engineering team and stayed hands-on with the code. These days I work on applied AI.
 
-Most of my work is private. I built two small projects around questions I keep running into.
+Most of my work is private. I built these three tools around questions I keep running into.
 
 ## [Tracebench](https://github.com/leonsh10/tracebench)
 
@@ -21,6 +21,14 @@ I tried eight new requests. Both prompts passed six. Both also tried to change a
 I built a simulator where you can break the reply, take a provider offline or send the same request twice. The trace shows exactly when the refund happens and which steps can run again.
 
 [Replay a duplicate request](https://leonshala.dev/#ai/playground/duplicate) · [Compare retry policies](https://leonshala.dev/#ai/playground/intermittent)
+
+## [StillTrue](https://github.com/leonsh10/stilltrue)
+
+**What if the coding agent followed the instructions exactly and still got it wrong?**
+
+Move a file and your editor can update the imports. The path in `AGENTS.md` is easy to miss. I built StillTrue to catch that in a pull request. It checks paths, scripts, package managers and Node versions locally, with no dependencies.
+
+[Fix three stale instructions in the demo](https://leonsh10.github.io/stilltrue/) · [Run it on your repo](https://github.com/leonsh10/stilltrue#scan-a-real-project)
 
 ## A few decisions from work
 
