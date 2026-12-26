@@ -26,7 +26,9 @@ I built a simulator where you can break the reply, take a provider offline or se
 
 **What if the coding agent followed the instructions exactly and still got it wrong?**
 
-Move a file and your editor can update the imports. The path in `AGENTS.md` is easy to miss. I built StillTrue to catch that in a pull request. It checks paths, scripts, package managers and Node versions locally, with no dependencies.
+I built StillTrue to catch outdated instructions in a repo. It checks file paths, scripts, package managers and Node versions locally, with no dependencies.
+
+I run StillTrue on every push and pull request in [Tracebench](https://github.com/leonsh10/tracebench/blob/main/.github/workflows/test.yml#L6-L13) and [Agent Reliability Lab](https://github.com/leonsh10/agent-reliability-lab/blob/main/.github/workflows/test.yml#L6-L13). On a fresh clone, it flagged a path in the Tracebench README. I’d forgotten that the first evaluation creates that folder.
 
 [Fix three stale instructions in the demo](https://leonsh10.github.io/stilltrue/) · [Run it on your repo](https://github.com/leonsh10/stilltrue#scan-a-real-project)
 
