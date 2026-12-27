@@ -2,37 +2,31 @@
 
 I’m a senior software engineer based in Pristina, Kosovo. I’ve built web and mobile products, led an engineering team and stayed hands-on with the code. These days I work on applied AI.
 
-Most of my work is private. I built these three tools around questions I keep running into.
+Most of my work is private. Here are three things I’ve been working on in public.
 
 ## [Tracebench](https://github.com/leonsh10/tracebench)
 
-**An agent passed eight of nine trials, up from four. Would you ship it?**
+I changed one line in a saved trace. The agent had muted alerts for 14 minutes. I changed the reply to say 40, and my test still passed. Tracebench now compares what the agent says with what it sent to the tool.
 
-I ran two prompts through Qwen3 locally. With the new prompt, the agent answered a file recovery question correctly twice. On the third try, it started talking about muting alerts. Tracebench lets you compare the replies and see the policy lookup it skipped.
+I ran two prompts locally with Qwen3. The score went from 4/9 to 8/9 on three repeated requests. On eight new ones, both prompts passed six. Both tried to change settings in a workspace the user could only view. The tool refused.
 
-I tried eight new requests. Both prompts passed six. Both also tried to change a workspace the user could only view.
-
-[Replay the original benchmark](https://leonsh10.github.io/tracebench/?run=qwen3) · [See the eight new requests](https://leonsh10.github.io/tracebench/?run=holdout)
+[See the 14-minute example](https://leonsh10.github.io/tracebench/?run=consistency) · [Replay the original run](https://leonsh10.github.io/tracebench/?run=qwen3) · [See the eight new requests](https://leonsh10.github.io/tracebench/?run=holdout)
 
 ## [Agent Reliability Lab](https://github.com/leonsh10/agent-reliability-lab)
 
-**A refund went through, but the agent got the amount wrong in its reply. What should it retry?**
+I wanted to know what a retry would do if a refund went through and the app had no record of it. I stopped a worker between those two writes. The next worker recovered the original receipt, and the simulated provider recorded one $39 refund.
 
-I built a simulator where you can break the reply, take a provider offline or send the same request twice. The trace shows exactly when the refund happens and which steps can run again.
-
-[Replay a duplicate request](https://leonshala.dev/#ai/playground/duplicate) · [Compare retry policies](https://leonshala.dev/#ai/playground/intermittent)
+[Replay the crash](https://leonshala.dev/#ai/playground/recovery) · [Run the SQLite experiment](https://github.com/leonsh10/agent-reliability-lab#run-it-locally) · [Compare retry policies](https://leonshala.dev/#ai/playground/intermittent)
 
 ## [StillTrue](https://github.com/leonsh10/stilltrue)
 
-**What if the coding agent followed the instructions exactly and still got it wrong?**
+The results folder was right there on my machine. It took a fresh clone of Tracebench to see what I’d missed in the README. The first run creates it.
 
-Move a file and your tests can still pass while the instructions in `AGENTS.md` send a coding agent to the old path. StillTrue compares both sides of a pull request to catch that.
+StillTrue checks instructions against the files in a repository. I run it on pushes and pull requests in [Tracebench](https://github.com/leonsh10/tracebench/blob/main/.github/workflows/test.yml#L6-L16) and [Agent Reliability Lab](https://github.com/leonsh10/agent-reliability-lab/blob/main/.github/workflows/test.yml#L6-L16).
 
-I run StillTrue on every push and pull request in [Tracebench](https://github.com/leonsh10/tracebench/blob/main/.github/workflows/test.yml#L6-L13) and [Agent Reliability Lab](https://github.com/leonsh10/agent-reliability-lab/blob/main/.github/workflows/test.yml#L6-L13). On a fresh clone, it flagged a path in the Tracebench README. I’d forgotten that the first evaluation creates that folder.
+I used 8,760 documents from 80 projects to tune the rules. Blocking findings fell from 759 in the earlier build to 569. All 49 missing references I’d verified still blocked.
 
-I tested it on 8,760 documents in 80 open-source projects. After I tuned the rules on those examples, blocking findings fell from 759 to 569. All 49 missing references I’d checked by hand still triggered the check.
-
-[Try the pull request](https://leonsh10.github.io/stilltrue/#pull-request) · [See the results](https://github.com/leonsh10/stilltrue/tree/v1.1.0-rc.1/benchmark) · [Would I let my own tool block a pull request?](https://leonshala.dev/writing/stilltrue-pull-requests/)
+[Try a pull request](https://leonsh10.github.io/stilltrue/#pull-request) · [Reproduce the results](https://github.com/leonsh10/stilltrue/tree/main/benchmark#reproduce-the-comparison) · [Read what I learned](https://leonshala.dev/writing/stilltrue-pull-requests/)
 
 ## A few decisions from work
 
