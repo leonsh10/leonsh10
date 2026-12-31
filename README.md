@@ -26,6 +26,12 @@ StillTrue checks instructions against the files in a repository. I run it on pus
 
 I used 8,760 documents from 80 projects to tune the rules. Blocking findings fell from 759 in the earlier build to 569. All 49 missing references I’d verified still blocked.
 
+Try the [npm package](https://www.npmjs.com/package/@leonsh10/stilltrue) with Node.js 22+. The example uses a sample repo and leaves your files alone.
+
+```sh
+npx @leonsh10/stilltrue@latest --example
+```
+
 [Try a pull request](https://leonsh10.github.io/stilltrue/#pull-request) · [Reproduce the results](https://github.com/leonsh10/stilltrue/tree/main/benchmark#reproduce-the-comparison) · [Read what I learned](https://leonshala.dev/writing/stilltrue-pull-requests/)
 
 ## A few decisions from work
